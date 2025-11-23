@@ -1,55 +1,206 @@
 body {
     margin: 0;
-    padding: 0;
     font-family: Arial, Helvetica, sans-serif;
-    background: #f2f2f2;
+    background: #f6f6f8;
     color: #333;
 }
 
-.hero {
-    background: linear-gradient(90deg, #6a5acd, #836fff);
-    padding: 60px;
-    text-align: center;
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 35px;
+    background: linear-gradient(90deg, #6a5acd, #8a63f1);
     color: white;
-    font-size: 2rem;
 }
 
-.seccion {
-    margin: 50px 0;
+.logo {
+    font-size: 1.25rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.nav-links a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    font-weight: normal;
+    font-size: 0.95rem;
+}
+
+.hero {
+    position: relative;
+    text-align: center;
+    padding: 140px 20px;
+    background: url("public/img/hero.webp") center/cover no-repeat;
+    color: white;
+    text-shadow: 0 3px 5px rgba(0,0,0,0.4);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(106,90,205,0.75), rgba(138,99,241,0.65));
+    z-index: 0;
+}
+
+.hero h1,
+.hero p,
+.hero .btn {
+    position: relative;
+    z-index: 1;
+}
+
+.btn {
+    background: #ff6f61;
+    border: none;
+    padding: 12px 30px;
+    color: white;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.section {
+    padding: 70px 30px;
     text-align: center;
 }
 
-.seccion h2 {
-    font-size: 2rem;
-    margin-bottom: 30px;
-}
-
-.grid {
+.cards {
     display: flex;
     justify-content: center;
-    gap: 20px;
+    gap: 30px;
     flex-wrap: wrap;
 }
 
 .card {
     background: white;
+    width: 300px;
     padding: 25px;
     border-radius: 15px;
-    width: 250px;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #4d61fc;
     font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+.cuidados-card {
+    background: white;
+    width: 240px;
+    padding: 20px;
+    border-radius: 15px;
+    font-size: 1.2rem;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
 }
 
 .galeria {
     display: grid;
-    grid-template-columns: repeat(3, 250px);
-    gap: 20px;
+    grid-template-columns: repeat(5, 230px);
+    gap: 25px;
     justify-content: center;
+    margin-top: 20px;
 }
 
-.foto {
-    background: #ddd;
-    width: 250px;
-    height: 200px;
-    border-radius: 10px;
+
+.tile {
+    width: 230px;
+    height: 180px;
+    border-radius: 12px;
+}
+
+.tile:nth-child(1) {
+    background: linear-gradient(135deg, #a7a6ff, #f2a9ff);
+}
+
+.tile:nth-child(2) {
+    background: linear-gradient(135deg, #fda7b2, #ff7fd1);
+}
+
+.tile:nth-child(3) {
+    background: linear-gradient(135deg, #6de7ff, #00c6ff);
+}
+
+.tile:nth-child(4) {
+    background: linear-gradient(135deg, #70ffba, #4df19f);
+}
+
+.tile:nth-child(5) {
+    background: linear-gradient(135deg, #ffc38b, #ff8b5d);
+}
+
+.tile:nth-child(6) {
+    background: linear-gradient(135deg, #c6fff6, #a7e8e0);
+}
+
+footer {
+    background: linear-gradient(135deg, #1f2937, #0f172a);
+    color: #d1d5db;
+    padding: 50px 0;
+}
+
+.footer-container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    width: 30%;
+    min-width: 250px;
+}
+
+.footer-column h2 {
+    color: #facc15;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.footer-column p,
+.footer-column ul li {
+    color: #d1d5db;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-icon {
+    color: #fb7185;
+    margin-right: 8px;
+}
+
+footer .copyright {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 10px;
+    color: #9ca3af;
+    font-size: 14px;
 }

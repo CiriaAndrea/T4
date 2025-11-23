@@ -6,39 +6,117 @@
     <title>Mundo Gatuno</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
+
+    <nav class="navbar">
+        <div class="logo">🐱 Mundo Gatuno</div>
+        <div class="nav-links">
+            <a href="#">Inicio</a>
+            <a href="#razas">Razas</a>
+            <a href="#cuidados">Cuidados</a>
+            <a href="#galeria">Galería</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </nav>
+
     <header class="hero">
         <h1>Bienvenido al Mundo Gatuno</h1>
+        <p>Descubre todo sobre estos adorables felinos y su maravilloso mundo</p>
+        <button class="btn">Conoce más</button>
     </header>
 
-    <section class="seccion">
+    <section id="razas" class="section">
         <h2>Razas de Gatos Populares</h2>
-        <div class="grid">
-            <div class="card">Gato Siamés</div>
-            <div class="card">Gato Persa</div>
-            <div class="card">Gato Bengalí</div>
+
+        <div class="cards">
+            <div class="card">
+                <img src="public/img/raza1.jpeg" class="card-img">
+                <h3>Gato Siamés</h3>
+                <p>Conocidos por su elegancia y personalidad vocal. Muy inteligentes y cariñosos.</p>
+            </div>
+
+            <div class="card">
+                <img src="public/img/raza2.jpeg" class="card-img">
+                <h3>Gato Persa</h3>
+                <p>De pelaje largo y rostro plano. Tranquilos y perfectos para la vida en interiores.</p>
+            </div>
+
+            <div class="card">
+                <img src="public/img/raza3.avif" class="card-img">
+                <h3>Maine Coon</h3>
+                <p>Una de las razas más grandes. Juguetones y conocidos como “gigantes gentiless”.</p>
+            </div>
         </div>
     </section>
 
-    <section class="seccion">
+    <section id="cuidados" class="section">
         <h2>Cuidados Esenciales</h2>
-        <div class="grid">
-            <div class="card">Baño y aseo</div>
-            <div class="card">Comida adecuada</div>
-            <div class="card">Visitas al veterinario</div>
+
+        <div class="cards cuidados-cards">
+            <div class="cuidados-card">
+                <h3>🥣 Alimentación</h3>
+                <p>Proporciona una dieta balanceada adecuada para su edad y necesidades específicas.</p>
+            </div>
+
+            <div class="cuidados-card">
+                <h3>💧 Hidratación</h3>
+                <p>Siempre agua fresca disponible. Considera fuentes de agua para gatos.</p>
+            </div>
+
+            <div class="cuidados-card">
+                <h3>🏡 Entorno Seguro</h3>
+                <p>Crea un espacio seguro con rascadores, juguetes y lugares para descansar.</p>
+            </div>
+
+            <div class="cuidados-card">
+                <h3>🧑‍⚕️ Salud</h3>
+                <p>Visitas regulares al veterinario y vacunación al día.</p>
+            </div>
         </div>
     </section>
 
-    <section class="seccion">
-        <h2>Galería de gatitos</h2>
+    <section id="galeria" class="section">
+        <h2>Galería de Gatitos</h2>
+
         <div class="galeria">
-            <div class="foto"></div>
-            <div class="foto"></div>
-            <div class="foto"></div>
-            <div class="foto"></div>
-            <div class="foto"></div>
-            <div class="foto"></div>
+            <div class="tile"></div>
+            <div class="tile"></div>
+            <div class="tile"></div>
+            <div class="tile"></div>
+            <div class="tile"></div>
+            <div class="tile"></div>
         </div>
     </section>
+
+    <footer id="contacto">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h2>Mundo Gatuno</h2>
+                <p>Tu fuente confiable de información sobre el cuidado y bienestar de los gatos.</p>
+            </div>
+
+            <div class="footer-column">
+                <h2>Enlaces Rápidos</h2>
+                <ul>
+                    <li>Inicio</li>
+                    <li>Razas</li>
+                    <li>Cuidados</li>
+                    <li>Galería</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h2>Contacto</h2>
+                <p><span class="footer-icon">📧</span> info@mundogatuno.com</p>
+                <p><span class="footer-icon">📞</span> +1 234 567 890</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            © 2024 Mundo Gatuno. Todos los derechos reservados.
+        </div>
+    </footer>
+
 </body>
 </html>
